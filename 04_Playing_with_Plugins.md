@@ -37,7 +37,7 @@ In this lab we will explore various plugins of Jenkins :
 
 <br />
 
-- Search for maven-plugin and install it without restart
+- Search for `maven integration` and install it without restart
 
 <br />
 
