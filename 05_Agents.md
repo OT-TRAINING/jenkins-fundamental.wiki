@@ -174,6 +174,10 @@ http://your_jenkins_url:8080/restart
 
 <br />
 
+Once you provide the above information, click `test connection` to check whether the connection is working properly with the AWS account or not.
+
+<br />
+
 - Create a freestyle job with the name "Dynamic Slave"
 
 - Go to Build and add step "Execute Shell"
