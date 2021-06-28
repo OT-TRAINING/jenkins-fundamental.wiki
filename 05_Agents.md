@@ -196,4 +196,4 @@ echo "${NODE_NAME}"
 
 <br /> <br />
 
-### **<ins>Previous</ins>**: [Playing with Plugins](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/04_Playing_with_Plugins) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Authentication and Authorization](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/06_Authentication_and_Authorization)
+### **<ins>Previous</ins>**: [Playing with Plugins](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/04_Playing_with_Plugins) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Authentication and Authorization](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/06_Authentication_and_Authorization)
