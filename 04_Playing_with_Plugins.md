@@ -151,6 +151,36 @@ In this lab we will explore various plugins of Jenkins :
 
 - For invoking the Jenkins job using REST API, there is a service already present in Jenkins which is called "Remote Access API" and let's call our checkout job by `curl` command
 
+Before using `curl` commands, We need to generate `API TOKEN` which will use as an authorization token.
+
+Click on the `user part` on the right top corner
+
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-user-url.png)
+
+<br />
+
+Click on `configure` on the left side of the user panel
+
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-user-panel.png)
+
+<br />
+
+To create a token,
+Under `API Token` -> click on `Add new Token` -> Provide name -> Click on `generate`
+
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-user-token-generation.png)
+
+<br />
+
+Once the token is generated, copy that token and replace `<TOKEN>` with the token you copied and also replace `<USERNAME>` with the user you used to generate the API token.
+
+<br />
 
 ```shell
 curl -X POST http://<USERNAME>:<TOKEN>@<URL>:8080/job/day1/job/tony-stark-checkout/buildWithParameters\?BRANCH_NAME\=origin/main
