@@ -47,7 +47,7 @@ In this lab we will explore various plugins of Jenkins :
 
 - Once the installation is done, restart Jenkins by URL.
 
-http://your_jenkins_url:8080/restart
+`http://your_jenkins_url:8080/restart`
 
 - Create a new job with the name <team_name>-maven-project-plugin and click on the maven project job type
 
@@ -97,7 +97,7 @@ http://your_jenkins_url:8080/restart
 
 - Once the installation is done, restart Jenkins by URL.
 
-http://your_jenkins_url:8080/restart
+`http://your_jenkins_url:8080/restart`
 
 - Click on the new view tab and create a new view with the name "<team_name>-build-monitor"
 
@@ -135,11 +135,11 @@ http://your_jenkins_url:8080/restart
 
 - Once the installation is done, restart Jenkins by URL.
 
-http://your_jenkins_url:8080/restart
+`http://your_jenkins_url:8080/restart`
 
 - Open the monitoring URL which is
 
-http://your_jenkins_url:8080/monitoring
+`http://your_jenkins_url:8080/monitoring`
 
 <br />
 
@@ -188,7 +188,7 @@ curl -X POST http://<USERNAME>:<TOKEN>@<URL>:8080/job/day1/job/tony-stark-checko
 
 - Once the installation is done, restart Jenkins by URL.
 
-http://your_jenkins_url:8080/restart
+`http://your_jenkins_url:8080/restart`
 
 - Go and configure the <team_name>-checkout job and under the "General Section" click on the "This project is parameterised" and remove the existing string parameter
 
