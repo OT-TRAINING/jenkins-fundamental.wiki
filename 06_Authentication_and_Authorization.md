@@ -104,4 +104,4 @@ http://your_jenkins_url:8080/restart
 
 <br /> <br />
 
-### **<ins>Previous</ins>**: [Agents](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/05_Agents) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Code Quality](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/07_Code_Quality)
+### **<ins>Previous</ins>**: [Agents](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/05_Agents) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Code Quality](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/07_Code_Quality)
