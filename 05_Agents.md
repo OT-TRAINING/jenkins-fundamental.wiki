@@ -178,6 +178,46 @@ Once you provide the above information, click `test connection` to check whether
 
 <br />
 
+Provide AMI information like name `Description` & `AMI ID`
+
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-ec2-slave-ami-info.png)
+
+<br />
+
+There are multiple options that you can provide but we are providing the information which is mandatory while configuring `AWS nodes`.
+
+- security group [ Default - region default ]
+- Remote user [ Default - root ]
+- AMI type
+
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-ec2-slave-info.png)
+
+<br />
+
+The above entries need to modify accordingly
+
+<br />
+
+Now, add labels information, add a unique label for `AWS Nodes`
+
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-ec2-slave-lables-info.png)
+
+<br />
+
+Under advanced section, Modify `Host Key Verification Strategy`
+
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-ec2-slave-host-key-check.png)
+
+<br />
+
 - Create a freestyle job with the name "Dynamic Slave"
 
 - Go to Build and add step "Execute Shell"
