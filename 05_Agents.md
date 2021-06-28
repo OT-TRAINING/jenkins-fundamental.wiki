@@ -153,6 +153,11 @@ echo "${NODE_NAME}"
 
 - Search for ec2 and install it without restart
 
+<br />
+
+![](https://github.com/OT-TRAINING/jenkins-fundamental/blob/main/screenshots/jenkins-amazonec2-plugin.png)
+
+<br />
 - Once the installation is done, restart Jenkins by URL
 
 http://your_jenkins_url:8080/restart
