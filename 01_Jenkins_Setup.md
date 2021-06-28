@@ -17,12 +17,15 @@ In this lab we will explore installing Jenkins:
 
 <br />
 
+Update the repositories
+
 ```shell
 sudo apt-get update
 ```
 
 <br />
 
+Install JDK
 
 ```shell
 sudo apt install default-jdk
