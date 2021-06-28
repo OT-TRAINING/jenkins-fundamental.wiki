@@ -156,6 +156,12 @@ http://your_jenkins_url:8080/monitoring
 curl -X POST http://<USERNAME>:<TOKEN>@<URL>:8080/job/day1/job/tony-stark-checkout/buildWithParameters\?BRANCH_NAME\=origin/main
 ```
 
+<br />
+
+or 
+
+<br />
+
 ```shell
 curl -X POST http://<USERNAME>:<TOKEN>@<URL>:8080/job/day1/job/tony-stark-checkout/build
 ```
