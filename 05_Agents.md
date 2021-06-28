@@ -160,7 +160,11 @@ echo "${NODE_NAME}"
 <br />
 - Once the installation is done, restart Jenkins by URL
 
-http://your_jenkins_url:8080/restart
+<br />
+
+`http://your_jenkins_url:8080/restart`
+
+<br />
 
 - Add IAM role to Jenkins EC2 instance for access to AWS
 
