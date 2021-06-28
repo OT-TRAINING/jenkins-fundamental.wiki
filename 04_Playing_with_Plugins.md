@@ -151,10 +151,16 @@ http://your_jenkins_url:8080/monitoring
 
 - For invoking the Jenkins job using REST API, there is a service already present in Jenkins which is called "Remote Access API" and let's call our checkout job by `curl` command
 
+
 ```shell
-curl http://your_jenkins_url:8080/job/day1/job/tony-stark-checkout/build \
-    --user USER:PASSWORD
+curl -X POST http://<USERNAME>:<TOKEN>@<URL>:8080/job/day1/job/tony-stark-checkout/buildWithParameters\?BRANCH_NAME\=origin/main
 ```
+
+```shell
+curl -X POST http://<USERNAME>:<TOKEN>@<URL>:8080/job/day1/job/tony-stark-checkout/build
+```
+
+<br />
 
 ### Git Branches Dynamic Fetch
 
