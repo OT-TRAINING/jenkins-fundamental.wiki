@@ -178,7 +178,7 @@ Under `API Token` -> click on `Add new Token` -> Provide name -> Click on `gener
 
 <br />
 
-Once the token is generated, copy that token and replace `<TOKEN>` with the token you copied and also replace `<USERNAME>` with the user you used to generate the API token.
+Once the token is generated, copy that token and replace `<TOKEN>` with the token you copied and also replace `<USERNAME>` with the `user` and `hostname`/`IP` you used to generate the API token.
 
 <br />
 
@@ -220,7 +220,7 @@ curl -X POST http://<USERNAME>:<TOKEN>@<URL>:8080/job/day1/job/tony-stark-checko
 
 `http://your_jenkins_url:8080/restart`
 
-- Go and configure the <team_name>-checkout job and under the "General Section" click on the "This project is parameterised" and remove the existing string parameter
+- Go and configure the <team_name>-checkout job and under the "General Section" click on the "This project is parameterized" and remove the existing string parameter
 
 <br />
 
