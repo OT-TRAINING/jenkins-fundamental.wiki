@@ -164,4 +164,4 @@ In this lab we will explore how we can implement Continuous Integration using Je
 
 <br /> <br />
 
-### **<ins>Previous</ins>**: [Authentication and Authorization](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/06_Authentication_and_Authorization) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Continous Integration](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/08_Continous_Integration)
+### **<ins>Previous</ins>**: [Authentication and Authorization](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/06_Authentication_and_Authorization) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Continous Integration](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/08_Continous_Integration)
