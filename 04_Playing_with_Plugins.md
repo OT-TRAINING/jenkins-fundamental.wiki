@@ -178,7 +178,7 @@ Under `API Token` -> click on `Add new Token` -> Provide name -> Click on `gener
 
 <br />
 
-Once the token is generated, copy that token and replace `<TOKEN>` with the token you copied and also replace `<USERNAME>` with the `user` and `hostname`/`IP` you used to generate the API token.
+Once the token is generated, copy that token and replace `<TOKEN>` with the token you copied and also replace `<USERNAME>` & `<URL>` with the `user` & `hostname`/`IP` you used to generate the API token.
 
 <br />
 
