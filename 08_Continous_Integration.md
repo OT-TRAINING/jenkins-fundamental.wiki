@@ -8,7 +8,7 @@ In this lab we will explore how we can implement Continuous Integration using Je
 
 ## Adding a Downstream Job for Code Coverage Analysis
 
-- First we have to install "cobertura" plugin into the system.
+- First, we have to install `cobertura` plugin into the system.
 
 - Create a freestyle Job name with "Code Coverage" and add your forked Github repo under the SCM section.
 
