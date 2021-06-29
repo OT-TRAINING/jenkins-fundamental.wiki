@@ -114,7 +114,7 @@ In this lab we will explore how we can implement Continuous Integration using Je
 
 ### Slack and Email Notification
 
-- Go to the Manage Jenkins > Manage Plugins and install the "Email Extended Template" and "Slack Notification" template
+- Go to the Manage Jenkins > Manage Plugins and install the `Email Extension Template` and `Slack Notification` template
 
 <br />
 
