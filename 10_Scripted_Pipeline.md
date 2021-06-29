@@ -19,7 +19,7 @@ In this lab we will create a Jenkins Scripted Pipeline for CI  :
 node("master") {
     codeCheckout(
         "https://github.com/OT-TRAINING/jenkins-fundamental",
-        "master"
+        "main"
     )
 }
 
@@ -43,7 +43,7 @@ def codeCheckout(gitUrl, gitBranch) {
 node("master") {
     codeCheckout(
         "https://github.com/OT-TRAINING/jenkins-fundamental",
-        "master"
+        "main"
     )
     codeStability("SampleJavaWebApp")
 }
@@ -74,7 +74,7 @@ def codeStability(dir) {
 node("master") {
     codeCheckout(
         "https://github.com/OT-TRAINING/jenkins-fundamental",
-        "master"
+        "main"
     )
     codeStability("SampleJavaWebApp")
     codeQuality("SampleJavaWebApp")
@@ -113,7 +113,7 @@ def codeQuality(dir) {
 node("master") {
     codeCheckout(
         "https://github.com/OT-TRAINING/jenkins-fundamental",
-        "master"
+        "main"
     )
     codeStability("SampleJavaWebApp")
     codeQuality("SampleJavaWebApp")
@@ -160,7 +160,7 @@ def codeCoverage(dir) {
 node("master") {
     executeCIPipeline(
         "https://github.com/OT-TRAINING/jenkins-fundamental",
-        "master",
+        "main",
         "SampleJavaWebApp"
     )
 }
