@@ -100,4 +100,4 @@ Follow the [notification steps](https://github.com/OT-TRAINING/jenkins-fundament
 
 <br /> <br />
 
-### **<ins>Previous</ins>**: [Code Quality](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/07_Code_Quality) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Pipeline Section](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/09_Pipeline_Section)
+### **<ins>Previous</ins>**: [Code Quality](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/06_Code_Quality) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Pipeline Section](https://github.com/OT-TRAINING/jenkins-fundamental/wiki/08_Pipeline_Section)
