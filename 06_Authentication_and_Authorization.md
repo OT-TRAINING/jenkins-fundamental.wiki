@@ -18,7 +18,7 @@ In this lab we will explore how authentication and authorization work in Jenkins
 
 <br />
 
-- Search for role-strategy and install it without restart
+- Search for `role-strategy` and install it without restart
 
 - Once the installation is done, restart Jenkins by URL
 
