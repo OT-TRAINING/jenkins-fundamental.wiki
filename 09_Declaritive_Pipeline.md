@@ -2,7 +2,7 @@
 
 In this lab we will create a Jenkins Declarative Pipeline for CI  :
 
-- Create a Jenkins Pipeline that will kick start the CI process if a commit is made.
+- Create a Jenkins Pipeline that will kick start the CI process manually.
 - Add a Stage in the pipeline to perform to Code stability.
 - Add a Stage in the pipeline to perform code quality analysis.
 - Add a Stage in the pipeline to perform code coverage analysis.
@@ -21,7 +21,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/OT-TRAINING/jenkins-fundamental'
+               git branch: 'main', url: 'https://github.com/OT-TRAINING/jenkins-fundamental.git'
             }
         }
     }
@@ -42,7 +42,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/OT-TRAINING/jenkins-fundamental'
+               git branch: 'main', url: 'https://github.com/OT-TRAINING/jenkins-fundamental.git'
             }
         }
         stage("Code Stability") {
@@ -68,7 +68,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/OT-TRAINING/jenkins-fundamental'
+               git branch: 'main', url: 'https://github.com/OT-TRAINING/jenkins-fundamental.git'
             }
         }
         stage("Code Stability") {
@@ -100,7 +100,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/OT-TRAINING/jenkins-fundamental'
+               git branch: 'main', url: 'https://github.com/OT-TRAINING/jenkins-fundamental.git'
             }
         }
         stage("Code Stability") {
@@ -136,7 +136,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/OT-TRAINING/jenkins-fundamental'
+               git branch: 'main', url: 'https://github.com/OT-TRAINING/jenkins-fundamental.git'
             }
         }
         stage("Code Stability") {
