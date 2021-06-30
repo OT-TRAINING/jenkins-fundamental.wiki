@@ -25,6 +25,7 @@ sudo adduser <team_name> --shell /bin/bash
 - Login to the slave server as a <team_name> user
 
 ```shell
+sudo su <team_name>
 mkdir ~/.ssh && cd ~/.ssh
 ```
 
